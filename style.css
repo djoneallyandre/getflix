@@ -1,0 +1,55 @@
+h1 {
+    color: rgb(157, 3, 3);
+    text-align: center;
+}
+
+body {
+    background-color: black;
+}
+
+
+.cor1 {
+    background-color: rgb(202, 202, 202);
+   
+}
+.poster {
+    width: 370px;       
+    height: 500px;       
+    overflow: hidden;    
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.poster:hover img {
+    transform: scale(1.10); 
+}
+
+
+
+.carousel-item img {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    transform-origin: center center;
+}
+
+.carousel-item img:hover {
+    transform: scale(1.12);
+    filter: brightness(1.15) contrast(1.05);
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+
+
+.poster {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    transform-origin: center center;
+}
+
+.poster:hover {
+    transform: scale(1.12);
+    filter: brightness(1.15) contrast(1.05);
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
